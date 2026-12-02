@@ -23,7 +23,7 @@ jobs:
         shell: bash -l {0}
         working-directory: analysis/neutron
         run: |
-          conda activate flibe-1l-run-4
+          conda activate flibe-1l-run-5
           python openmc_model.py
           jupyter-nbconvert --to notebook postprocessing.ipynb --execute
 
@@ -31,7 +31,7 @@ jobs:
         shell: bash -l {0}
         working-directory: analysis/neutron
         run: |
-          conda activate flibe-1l-run-4
+          conda activate flibe-1l-run-5
           papermill foil_analysis_NaI.ipynb temp.ipynb -p download_from_raw False
           jupyter-nbconvert --to notebook --execute temp.ipynb
 
@@ -39,5 +39,5 @@ jobs:
         shell: bash -l {0}
         working-directory: analysis/tritium
         run: |
-          conda activate flibe-1l-run-4
+          conda activate flibe-1l-run-5
           jupyter-nbconvert --to notebook tritium_model.ipynb --execute
